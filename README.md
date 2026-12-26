@@ -3,6 +3,10 @@
 Code, templates and exercises for the video course on
 [The AI Threat Index](https://www.youtube.com/@theaithreatindex).
 
+This is a hands-on AI security engineering tutorial. Watch it with full transcripts on
+[shantoroy.com](https://shantoroy.com/resources/course/), or as a
+[YouTube playlist](https://www.youtube.com/playlist?list=PLRaWDSRjzOcc).
+
 Each module has its own folder. New folders appear as the modules are published.
 
 | Module | Topic | Files |
