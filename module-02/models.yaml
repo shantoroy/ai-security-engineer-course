@@ -1,0 +1,14 @@
+# Video 2.7: pin the version, and test the next one before you move.
+# The names and dates are made up. Use the exact names from your provider.
+
+support_bot:
+  # not this: it can change overnight
+  # model: "provider/chat-latest"
+
+  model: "provider/chat-2026-03-01"
+  retires: "2027-03-01"
+  owner: "support-platform"
+
+  candidate:
+    model: "provider/chat-2026-09-15"
+    run_suite: true

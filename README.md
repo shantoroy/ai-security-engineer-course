@@ -8,6 +8,7 @@ Each module has its own folder. New folders appear as the modules are published.
 | Module | Topic | Files |
 |---|---|---|
 | 1 | Introduction to AI Security Engineering | [module-01](module-01/) |
+| 2 | AI, ML, LLM & Generative AI Fundamentals | [module-02](module-02/) |
 
 ## Set up
 
