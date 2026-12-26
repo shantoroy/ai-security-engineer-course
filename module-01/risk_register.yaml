@@ -1,0 +1,21 @@
+# Video 1.2: a risk register. The first row is the one from the video.
+# Copy the empty row for each new risk.
+#
+# OWASP Top 10 for LLM Applications: https://genai.owasp.org/llm-top-10/
+# MITRE ATLAS: https://atlas.mitre.org/
+
+- risk: Ticket text steers the refund tool
+  asset: Customer payments
+  owner: Payments team            # in practice, a named person
+  owasp: LLM01 Prompt injection
+  atlas: AML.T0051
+  assumes:                        # if one turns out wrong, reopen this row
+    - only staff can edit the help articles
+    - the refund tool has a hard cap
+
+- risk: ""
+  asset: ""
+  owner: ""
+  owasp: ""
+  atlas: ""
+  assumes: []

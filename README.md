@@ -1,0 +1,38 @@
+# Become an AI Security Engineer
+
+Code, templates and exercises for the video course on
+[The AI Threat Index](https://www.youtube.com/@theaithreatindex).
+
+Each module has its own folder. New folders appear as the modules are published.
+
+| Module | Topic | Files |
+|---|---|---|
+| 1 | Introduction to AI Security Engineering | [module-01](module-01/) |
+
+## Set up
+
+You need Python 3.11 or newer. Video 1.6 walks through the full lab, including Docker and Ollama.
+
+```bash
+git clone https://github.com/shantoroy/ai-security-engineer-course.git
+cd ai-security-engineer-course
+python3 -m venv ai-lab
+source ai-lab/bin/activate        # Windows: ai-lab\Scripts\activate
+pip install -r requirements.txt
+```
+
+## Lab rules
+
+- Use made-up data only. No real secrets, no real customer data.
+- Keep every service on localhost.
+- Attack only systems you own or have written permission to test.
+- Download only from official sources.
+- Reset often, so you start from a clean state.
+
+The examples are small on purpose, so one idea is easy to see. They are for learning, not for production.
+
+## License
+
+Code is under the [MIT License](LICENSE). The videos are not covered by it.
+
+By [Shanto Roy](https://shantoroy.com)

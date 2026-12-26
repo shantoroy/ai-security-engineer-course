@@ -1,0 +1,4 @@
+# The three packages installed in video 1.6, pinned to exact versions.
+fastapi==0.168.5
+pydantic==2.14.4
+requests==2.34.2
