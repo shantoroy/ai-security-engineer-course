@@ -1,0 +1,14 @@
+# Video 3.6: an inventory of every model, adapter and dataset you use. The entry is made up.
+# When an advisory comes out:  grep -B4 4f1c9e2 ai-bom.yaml
+- name: support-classifier
+  type: adapter                    # model, adapter, dataset or tokenizer
+  base: llama-3.2-3b
+  source: https://hub.example.com/some-publisher/support-classifier
+  revision: 4f1c9e2a7b             # an exact commit, never "main"
+  sha256: "<paste the full hash>"
+  format: safetensors
+  license: "<name of the license>"
+  trained_on: internal tickets, 2025, masked
+  approved_by: security
+  runs_in: [support-api, email-triage]
+  owner: support-platform

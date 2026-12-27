@@ -2,3 +2,6 @@
 fastapi==0.168.5
 pydantic==2.14.4
 requests==2.34.2
+
+# Module 3 tests
+pytest==9.2.0
