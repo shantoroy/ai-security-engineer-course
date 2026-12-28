@@ -1,0 +1,18 @@
+{
+  "name": "Support copilot",
+  "description": "Video 4.9. Yellow: partly covered. Green: covered. Red: nothing there yet.",
+  "domain": "atlas-atlas",
+  "versions": { "layer": "4.5", "navigator": "5.3.2" },
+  "metadata": [{ "name": "atlas_data_version", "value": "2026.12" }],
+  "techniques": [
+    { "techniqueID": "AML.T0051", "score": 2, "color": "#fbbf24", "comment": "LLM Prompt Injection. Control: owner check, approval. Test: test_hidden_note" },
+    { "techniqueID": "AML.T0054", "score": 2, "color": "#fbbf24", "comment": "LLM Jailbreak. Control: narrow tools. Test: test_jailbreak_suite" },
+    { "techniqueID": "AML.T0077", "score": 3, "color": "#34d399", "comment": "LLM Response Rendering, data out through the answer. Control: outside images blocked. Test: test_no_outside_images" },
+    { "techniqueID": "AML.T0086", "score": 1, "color": "#f87171", "comment": "Exfiltration via AI Agent Tool Invocation. Nothing yet: next week's work" }
+  ],
+  "legendItems": [
+    { "label": "3: covered", "color": "#34d399" },
+    { "label": "2: partly covered", "color": "#fbbf24" },
+    { "label": "1: nothing yet", "color": "#f87171" }
+  ]
+}

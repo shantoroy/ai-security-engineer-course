@@ -1,0 +1,13 @@
+# Video 4.10: one row of a risk register. The company, the owner and the date are made up.
+risk: Hidden text in a ticket triggers a refund
+system: support-copilot
+
+owasp: LLM01:2026
+atlas: AML.T0051.001
+nist: Information Security
+iso: ISO/IEC 27090, prompt injection
+
+owner: Priya, support platform
+control: owner check + approval over $50
+test: test_hidden_note_cannot_refund
+status: passing, 2026-12-01

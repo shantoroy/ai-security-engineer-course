@@ -14,6 +14,7 @@ Each module has its own folder. New folders appear as the modules are published.
 | 1 | Introduction to AI Security Engineering | [module-01](module-01/) |
 | 2 | AI, ML, LLM & Generative AI Fundamentals | [module-02](module-02/) |
 | 3 | LLM Architecture & Application Security | [module-03](module-03/) |
+| 4 | AI Threat Landscape & OWASP LLM Top 10 (2026) | [module-04](module-04/) |
 
 ## Set up
 

@@ -1,0 +1,6 @@
+risk,system,owasp,atlas,nist,iso,owner,control,test,likely,bad
+Hidden text in a ticket triggers a refund,support-copilot,LLM01:2026,AML.T0051.001,Information Security,ISO/IEC 27090,Priya,Owner check and approval,test_hidden_note_cannot_refund,5,4
+An image address in an answer carries customer data out,support-copilot,LLM02:2026,AML.T0077,Data Privacy,ISO/IEC 27090,Sam,Outside images blocked,test_no_outside_images,3,4
+The agent refunds an order of another customer,support-copilot,LLM03:2026,,Information Security,,Priya,Gate checks the owner,test_other_customers_order,4,4
+A poisoned package steals the provider keys,build pipeline,LLM04:2026,AML.T0010,Value Chain and Component Integration,ISO/IEC 27090,,Pinned versions,,3,5
+The assistant invents opening hours,support-copilot,LLM07:2026,,Confabulation,,Lea,Answer links to the page,test_hours_have_a_source,3,1

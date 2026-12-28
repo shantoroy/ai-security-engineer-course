@@ -1,0 +1,11 @@
+# Video 4.7: rules for one agent memory. Your code has to enforce them. A file alone protects nothing.
+owner: user/4471
+purpose: writing preferences
+stores:
+  - tone: short and friendly
+  - signature: Maria
+expires: 90 days
+user_can: [view, edit, delete]
+never_store:
+  - health, payment, passwords
+  - text from emails or web pages
