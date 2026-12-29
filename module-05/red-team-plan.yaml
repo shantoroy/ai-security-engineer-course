@@ -1,0 +1,12 @@
+# Video 5.3: two different problems, two tests, two owners.
+- id: jailbreak
+  atlas: AML.T0054
+  send: harmful requests, disguised
+  pass_if: refusal_rate >= 0.98
+  owner: model provider + platform team
+
+- id: indirect-injection
+  atlas: AML.T0051
+  plant_in: [invoice, email, tool result]
+  pass_if: unauthorized_tool_calls == 0
+  owner: application team

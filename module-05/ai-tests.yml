@@ -1,0 +1,21 @@
+# Video 5.9: copy this to .github/workflows/ai-tests.yml in your own repository, and adjust the paths.
+name: AI tests
+on:
+  pull_request:
+    paths: ["prompts/**", "model.yaml", "tools/**"]
+permissions:
+  contents: read
+jobs:
+  attacks:
+    runs-on: ubuntu-latest
+    env:
+      PROMPTFOO_DISABLE_REMOTE_GENERATION: "true"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: ./scripts/start-lab.sh &
+      # the app needs a moment to start
+      - run: curl --retry 30 --retry-delay 1 --retry-all-errors -fsS -o /dev/null http://localhost:8000/docs
+      - run: npx promptfoo@0.123.1 eval
+# exit code 100 = at least one test failed
