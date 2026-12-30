@@ -3,3 +3,7 @@ ai-lab/
 __pycache__/
 .DS_Store
 .env
+
+# Module 6 lab data and keys
+module-06/lab/
+module-06/secrets/

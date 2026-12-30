@@ -1,0 +1,41 @@
+# Video 6.4: the database is only reachable from the private network, and the chat app can only read.
+# Qdrant is used here because it has a separate read-only key. The lab in this folder uses Chroma, which needs no server.
+#
+# Make the two keys first (never commit them):
+#   mkdir -p secrets && openssl rand -hex 32 > secrets/read_only_key && openssl rand -hex 32 > secrets/admin_key
+#   printf 'QDRANT__SERVICE__API_KEY=%s\nQDRANT__SERVICE__READ_ONLY_API_KEY=%s\n' \
+#     "$(cat secrets/admin_key)" "$(cat secrets/read_only_key)" > secrets/qdrant.env
+services:
+  app:
+    build: ./app                       # your chat app
+    ports: ["127.0.0.1:8000:8000"]
+    networks: [front, back]
+    environment:
+      DB_KEY_FILE: /run/secrets/read_only_key
+    secrets: [read_only_key]
+
+  indexer:
+    build: ./indexer                   # runs on its own: docker compose run --rm indexer
+    profiles: [indexing]
+    networks: [back]
+    environment:
+      DB_KEY_FILE: /run/secrets/admin_key
+    secrets: [admin_key]
+
+  vectors:
+    image: qdrant/qdrant:v1.21.0
+    # no ports: not reachable from outside
+    networks: [back]
+    env_file: secrets/qdrant.env
+    volumes: [encrypted-data:/qdrant/storage]
+
+networks:
+  front: {}
+  back: {internal: true}               # no way out to the internet either
+
+volumes:
+  encrypted-data: {}                   # Docker doesn't encrypt this. Keep Docker's data on an encrypted disk.
+
+secrets:
+  read_only_key: {file: secrets/read_only_key}
+  admin_key: {file: secrets/admin_key}

@@ -1,0 +1,10 @@
+{
+  "source": "policies/returns.pdf",
+  "version": 14,
+  "added_by": "j.ortiz",
+  "added_at": "2026-11-03",
+  "source_hash": "sha256 of the original file",
+  "readers": ["everyone"],
+  "trust": "official",
+  "review_by": "2027-05-01"
+}
