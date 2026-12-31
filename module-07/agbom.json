@@ -1,0 +1,17 @@
+{
+  "agbom_version": "0.1.0",
+  "agent": {"agent_id": "returns", "version": "2.3.0"},
+  "generated_at": "2026-12-18T09:00:00Z",
+  "components": [
+    {
+      "id": "tool-refund", "type": "tool", "name": "refund", "version": "1.4.0", "provider": "Payments team",
+      "tool_fields": {"capability": "payments.write"},
+      "registration_provenance": {"provenance_id": "r1", "origin": "system", "source_id": "agent-config.yaml"}
+    },
+    {
+      "id": "tool-order", "type": "tool", "name": "get_order", "version": "2.0.1", "provider": "Shop team",
+      "tool_fields": {"capability": "orders.read"},
+      "registration_provenance": {"provenance_id": "r2", "origin": "system", "source_id": "agent-config.yaml"}
+    }
+  ]
+}

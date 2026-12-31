@@ -1,0 +1,10 @@
+{
+  "roles": {
+    "support": ["read_ticket", "draft_email"],
+    "admin":   ["read_ticket", "draft_email", "delete_record"]
+  },
+  "agent":      ["read_ticket", "draft_email", "delete_record"],
+  "approve":    ["delete_record"],
+  "own_domain": "@acme.test",
+  "max_calls":  6
+}

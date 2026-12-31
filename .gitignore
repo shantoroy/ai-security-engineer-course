@@ -7,3 +7,6 @@ __pycache__/
 # Module 6 lab data and keys
 module-06/lab/
 module-06/secrets/
+
+# Module 7: the kill switch file
+module-07/project-4/STOP

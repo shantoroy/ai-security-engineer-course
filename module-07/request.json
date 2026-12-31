@@ -1,0 +1,13 @@
+{
+  "method": "steps/toolCallRequest",
+  "params": {
+    "metadata": {"agent_id": "returns", "session_id": "5f0c"},
+    "payload": {
+      "tool": {"name": "refund"},
+      "arguments": {
+        "order_id": {"value": 77, "provenance": {"provenance_id": "p1", "origin": "user_input"}},
+        "amount": {"value": 40, "provenance": {"provenance_id": "p2", "origin": "tool_output", "source_id": "read_email"}}
+      }
+    }
+  }
+}

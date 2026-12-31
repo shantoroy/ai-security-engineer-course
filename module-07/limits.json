@@ -1,0 +1,6 @@
+{
+  "read_order":    {"per_task": 50},
+  "send_email":    {"per_task": 3, "per_day": 200},
+  "refund":        {"per_task": 1, "max_amount": 100, "per_day_total": 2000},
+  "delete_record": {"per_task": 1, "max_records": 5}
+}

@@ -17,6 +17,7 @@ Each module has its own folder. New folders appear as the modules are published.
 | 4 | AI Threat Landscape & OWASP LLM Top 10 (2026) | [module-04](module-04/) |
 | 5 | Prompt Injection, Jailbreaks & Adversarial Attacks | [module-05](module-05/) |
 | 6 | RAG Security & Vector Database Security | [module-06](module-06/) |
+| 7 | Agentic AI Security | [module-07](module-07/) |
 
 ## Set up
 
