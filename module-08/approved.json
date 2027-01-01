@@ -1,0 +1,4 @@
+[
+  {"command": ["python", "/opt/mcp/tickets.py"], "env": ["TICKETS_KEY"]},
+  {"url": "https://mcp.acme.com/calendar"}
+]

@@ -10,3 +10,8 @@ module-06/secrets/
 
 # Module 7: the kill switch file
 module-07/project-4/STOP
+
+# Module 8 lab key, a stolen token, and the changed description
+module-08/lab-key*
+module-08/project-3/stolen_token.txt
+module-08/project-3/description_a.txt

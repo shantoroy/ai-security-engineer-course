@@ -18,6 +18,7 @@ Each module has its own folder. New folders appear as the modules are published.
 | 5 | Prompt Injection, Jailbreaks & Adversarial Attacks | [module-05](module-05/) |
 | 6 | RAG Security & Vector Database Security | [module-06](module-06/) |
 | 7 | Agentic AI Security | [module-07](module-07/) |
+| 8 | Model Context Protocol (MCP) Security | [module-08](module-08/) |
 
 ## Set up
 

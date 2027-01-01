@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "notes": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm",
+               "--network", "none",
+               "--read-only", "--cap-drop", "ALL",
+               "-v", "/home/maya/notes:/notes:ro",
+               "mcp-notes:2.4.1"]
+    }
+  }
+}

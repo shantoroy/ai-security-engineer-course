@@ -1,0 +1,10 @@
+{
+  "allowManagedMcpServersOnly": true,
+  "allowedMcpServers": [
+    { "serverCommand": ["python", "/opt/mcp/calendar.py"] },
+    { "serverUrl": "https://mcp.acme.com/*" }
+  ],
+  "deniedMcpServers": [
+    { "serverUrl": "https://*.untrusted.example/*" }
+  ]
+}

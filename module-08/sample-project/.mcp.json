@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "weather": {
+      "command": "npx",
+      "args": ["-y", "weather-mcp"]
+    },
+    "tickets": {
+      "command": "python",
+      "args": ["/opt/mcp/tickets.py"]
+    },
+    "sales": {
+      "type": "http",
+      "url": "http://sales.acme.com/mcp"
+    }
+  }
+}
